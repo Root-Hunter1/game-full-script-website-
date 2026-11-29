@@ -87,7 +87,7 @@ cd project_restore
 Start PostgreSQL, then create a user and a database. The examples below use user `apex`, password `change_me` and database `topup`. Change these to your own values.
 
 ```bash
-sudo -u postgres psql -c "CREATE USER apex WITH PASSWORD 'change_me';"
+sudo -u postgres psql -c "CREATE USER 'apex' WITH PASSWORD 'change_me';"
 sudo -u postgres psql -c "CREATE DATABASE topup OWNER apex;"
 sudo -u postgres psql -d topup -c "GRANT ALL ON SCHEMA public TO apex;"
 ```
